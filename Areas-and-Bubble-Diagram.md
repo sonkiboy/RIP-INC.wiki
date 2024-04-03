@@ -1,0 +1,25 @@
+# Main Lobby
+The main lobby is the entrance to the facility as a whole. It is a multi layered area with a wide open center towering up through the levels. The whole area is decorated with pleasant architectural features and details, yet due to recent events a lot of the furniture has been tossed around and ruined. The main floor the player enters into starts out very calm with no visible threats. A waiting area and check in desk is positioned in front of the entrance with staircases leading up to the first balcony. This balcony connects to the Communal Office space and the locked entrance to Research and Development. The stairs leading to the Upper Lobby Balcony have been blocked off, but are visible from the main lobby and reside above the first balcony.
+
+# Communal Office
+A typical cubical like office space where many of the business men of this facility would work. Residing on the first balcony of the Main Lobby this is one of the first areas the player must traverse. This is also where the player will have their first combat encounter with the Zombies. These enemies are positioned to start the challenge off low and give the player the impression that these used to be the employees of this facility. Near the back of the office space is a sectioned off private office for the director of communications where the player can gather a key card for the locked door to Research and Development back in the Main Lobby
+
+# Research and Development
+This area is a laboratory where the company would research new chemical compounds and solutions. The areas is mainly a collection of smaller connected rooms filled with lab tables and various pieces of equipment, all connected by a central hall. This central hall leads from the Main Lobby, to a staircase leading upwards to the Experimentation Facilities, which the player must pass through in order to get to the Upper Lobby Balcony. However, the central hall is blocked off by a series of barricades comprised of filing cabinets and tables, so the player must go through the maze of lab rooms to make it through the staircase. In this maze of rooms the player can find the Thunderbolt weapon, powerful but with scarce ammo placed throughout the map. There are also various zombies and the introduction of the rottweilers, that are able to quickly navigate the maze and hide behind the tables.
+
+# Experimentation Facilities
+One of the shorter areas, the Experimentation Facility is a collection of chambers designed to contain the creatures that were being experimented on. These chambers are small rooms with a glass divider that allows for easy observation, as well as a heavy duty door leading into the interior. While there are some creatures still within the chambers, much resembling the enemies the player has encountered so farm, a few of the later chambers have broken walls and/or doors with blood trails leading to the Upper Balcony. 
+
+# Upper Lobby Balcony
+The upper area of the Main Lobby, this balcony overlooks the lower sections of the map that the player has traversed so far. The edge of the balcony is made up of glass barriers and concrete pillars that stretch from floor to ceiling. When the player first arrives in this upper area of the lobby, three Scrags will have appeared in the open area beyond the balcony barrier that the player must fight. There will be a couple extra thunderbolt ammo boxes to assist. On the other side of the room the player can enter the Production and Fabrications department.
+
+# Production and Fabrications
+This area is a dingy industrial facility, a stark contrast to the more pristine areas the player has travelled through so far. Large vats of toxic chemicals line the walls of this large warehouse, some of which have burst and spilled through the area. Explosive crates are placed through out that either punish the players poor accuracy and spacial awareness, or reward them for careful use of their environment. The player must navigate by using the narrow cat walks and conveyer belts to get through the facility. About half way through the player is given the super nail gun to aid in clearing out the narrow passage ways. All of the previous enemies are all combined in this area. Once beyond the acid infested area, the Fiend is introduced, and the player must defeat it to gain access to the Rooftop where they can escape.
+
+# Rooftop Escape
+Once through the Fabrications facility, the player ends up on the roof top, where they are given one last combat challenge before completing the level. Scrags are flying over head in the stormy skies, rottweilers are gathered in swarms, and a Fiend is placed on the far side. There are a few ammo boxes and health packs positioned behind points of cover, but other than that the arena is very open. Once all the enemies are defeated, the player is able to reach the exit.
+
+# Bubble Map
+<img width="697" alt="Screenshot 2024-04-03 at 6 20 22 PM" src="https://github.com/sonkiboy/SPLD-Quake/assets/116220024/91962136-16ed-40af-876c-c245303ebafa">
+
+
