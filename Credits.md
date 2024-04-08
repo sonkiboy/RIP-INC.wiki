@@ -1,17 +1,17 @@
 King Pin Full: https://www.quaddicted.com/files/wads/kingpin_full.zip
 
-Cyber:
+Cyber: https://www.quaddicted.com/files/wads/cyber.zip
 
 3ds: Dieter Seelig https://www.gamers.org/pub/idgames2/graphics/texture_wads/3ds.zip
 
-Hipnotic:
+Hipnotic: https://www.quaddicted.com/files/wads/hipnotic.wad.zip
 
 doom3_tex: https://www.quaddicted.com/files/wads/Doom3_tex.zip
 
-cb_lab:
+cb_lab: https://www.quaketastic.com/files/texture_wads/cb_lab.zip
 
-cb_obj:
+cb_obj: https://www.quaketastic.com/files/texture_wads/cb_obj.zip
 
-cb_deco:
+cb_deco: https://www.quaketastic.com/files/texture_wads/cb_deco.zip
 
 tech: Fiber Optic https://www.gamers.org/pub/idgames2/graphics/texture_wads/tech.zip
