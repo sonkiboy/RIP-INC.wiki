@@ -15,6 +15,12 @@ WHERE IS THE BATHROOM:
 It's on the first balcony next to the Communications Office! That is to say this is an environment originally meant to be a company, with workers and a job hierarchy. Office spaces will have branching rooms for department heads, janitors closets will be littered around, lab spaces will have experiments being worked on, etc. Building out a map layout that feels like it could be a real office space will help use prior knowledge of how a space like this is typically organized.
 
 # WAD Textures
+Texture credits and links can be found on the Credits page!
+![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/b8ba2580-e4cd-417d-99ea-1df6d2f2c4a9)
+![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/bf125ed2-3417-4c16-accf-7207922123af)
+![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/465fed2c-cd17-4894-89cc-4578604d5907)
+![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/6268d46c-1bd4-465d-9858-d7d673fb4e8d)
+
 
 # Inspiration
 ![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/81ceefb8-e784-4785-a5af-734d76cedae0)
