@@ -13,4 +13,9 @@ Upstairs the player will see two zombies in the bath rooms, and two more leading
 With the Red Key now, the player has to go back out to the balcony and go to the other side. This is also a good opportunity for the player to start clearing out the zombies and loot the bathrooms if they haven't had a chance. Once they get to the other side of the balcony and almost at the Lab door, three zombies appear in a group. This is to allow the player a chance to get a really satisfying group kill to end off clearing out this area.
 ![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/a9034f8e-b9a3-47f5-b002-bc9a04f0e6df)
 
+After the player traverses the Lab and Experimentation Facility, the player now finds themselves on the Second Balcony. Flying just beyond the ledge of the balcony are 3 Scrags and a few zombies lurking about. The ground here is also broken in areas and the furniture is tossed all around. The player at this point now has the Yellow Key and can access the Elevator. The player needs to use the elevator to go back down to the first floor, however around the corner on the other side of the balcony is the Rocket Launcher. The player needs to do some platforming to get over to it, and kill the Scrag guarding it. 
+![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/1d7ef768-e42a-4b16-90c1-7fa3559fb45a)
+
+Once back on the ground floor, the player uses the Yellow Key to open the large freight doors right next to the elevator and get to the Production Facility. From this point forwards the player will make their way through the production plant and reach the end of the level.
+![image](https://github.com/sonkiboy/SPLD-Quake/assets/116220024/a9b6c91a-9dd2-49af-af7e-de670d4bc555)
 
