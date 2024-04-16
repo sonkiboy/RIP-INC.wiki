@@ -1,3 +1,5 @@
+## Metrics
+
 **All metrics used are in Trenchbroom Grid Size 16**
 
 How many Quake units for your narrowest path you want to use?
